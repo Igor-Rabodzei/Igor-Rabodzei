@@ -1,5 +1,3 @@
-<img src="https://capsule-render.vercel.app/api?type=waving&color=0:0f172a,50:4f46e5,100:06b6d4&height=200&section=header&text=Ihor%20Rabodzei&fontSize=56&fontColor=ffffff&fontAlignY=36&desc=Engineering%20Leader%20%E2%80%A2%20R%26D%20Team%20Lead%20%E2%80%A2%20AI%20Systems%20Architect&descAlignY=58&descSize=18&animation=fadeIn" width="100%" alt="Ihor Rabodzei" />
-
 <div align="center">
 
 <a href="https://github.com/Igor-Rabodzei">
