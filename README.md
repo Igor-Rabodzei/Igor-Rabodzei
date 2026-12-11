@@ -115,12 +115,10 @@ flowchart LR
 
 <div align="center">
 
-<img height="170" src="https://github-readme-stats.vercel.app/api?username=Igor-Rabodzei&show_icons=true&theme=tokyonight&hide_border=true&count_private=true&include_all_commits=true" alt="GitHub stats" />
-<img height="170" src="https://github-readme-stats.vercel.app/api/top-langs/?username=Igor-Rabodzei&layout=compact&theme=tokyonight&hide_border=true&langs_count=8" alt="Top languages" />
+<img width="100%" src="https://github-profile-summary-cards.vercel.app/api/cards/profile-details?username=Igor-Rabodzei&theme=tokyonight" alt="Profile details" />
 
-<img src="https://streak-stats.demolab.com?user=Igor-Rabodzei&theme=tokyonight&hide_border=true" alt="GitHub streak" />
-
-<img width="100%" src="https://github-readme-activity-graph.vercel.app/graph?username=Igor-Rabodzei&theme=tokyo-night&hide_border=true&area=true" alt="Activity graph" />
+<img height="180" src="https://github-profile-summary-cards.vercel.app/api/cards/stats?username=Igor-Rabodzei&theme=tokyonight" alt="GitHub stats" />
+<img height="180" src="https://streak-stats.demolab.com?user=Igor-Rabodzei&theme=tokyonight&hide_border=true" alt="GitHub streak" />
 
 </div>
 
